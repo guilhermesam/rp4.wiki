@@ -1,6 +1,6 @@
 # Wiki - RP 4
 
-- [Configurando um projeto TypeScript](configurando-um-projeto-typescript)
+- [Configurando um projeto TypeScript](#configurando-um-projeto-typescript)
 
 ## Configurando um projeto TypeScript
 - Inicializando o projeto com yarn:
