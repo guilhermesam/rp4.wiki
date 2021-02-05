@@ -1,14 +1,20 @@
 # Wiki - RP 4
 
-- [Configurando um projeto TypeScript através do clone do repositório](#configurando-um-projeto-typescript-através-do-clone-do-repositório)
+- [Executando o projeto localmente](#executando-o-projeto-localmente)
 
-- [Configurando um projeto TypeScript a partir do zero](#configurando-um-projeto-typescript-a-partir-do-zero)
-
-## Configurando um projeto TypeScript através do clone do repositório
+## Executando o projeto localmente
 
 - Clonando o repositório
 
 `git clone https://github.com/guilhermesam/rp4`
+
+- Caso não tenha o yarn instalado, instale-o com o comando:
+
+`npm install --global yarn`
+
+- Verificando a instalação:
+
+`yarn --version`
 
 - Instalando as dependências a partir do *package.json*:
 
@@ -18,20 +24,4 @@
 
 `yarn dev`
 
-## Configurando um projeto TypeScript a partir do zero
-
-- Inicializando o projeto com yarn:
-
-`yarn init -y`
-
-- Adicionando o TypeScript como dependência do projeto, em modo de desenvolvimento:
-
-`yarn add typescript -D`
-
-- Inicializando o TypeScript e Webpack no projeto:
-
-`yarn tsc --init`
-
-- Executando o script principal do projeto:
-
-`yarn dev`
+- O projeto possui o ESLint, uma ferramenta que garante que o código manterá um padrão de escrita. Para garantir a funcionalidade, pode ser necessário instalar uma extensão na IDE. No VSCode, a extensão chama-se "ESLint", do autor Dirk Baeumer. 
