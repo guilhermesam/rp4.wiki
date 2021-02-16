@@ -75,10 +75,17 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 ### 4.1 Requisitos funcionais
 |Identificador| RF 1                                                                                                           |
 |-------------|----------------------------------------------------------------------------------------------------------------|
-| Nome        |  Manter usuário,                                                                                               |
-| Versão      |  1.0                                                                                                           |
+| Nome        | Manter usuário                                                                                                 |
+| Versão      | 1.0                                                                                                            |
 | Descrição   | O sistema deve realizar todas as ações de gerenciamento de usuários.                                           |
 | Regra de negócio   | -                                                                                                       |
+
+|Identificador| RF 1                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Efetuar login                                                                                                  |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | O usuário deve conseguir acessar sua conta no sistema através de seus dados cadastrais.                        |
+| Regra de negócio   | RN1                                                                                                     |
 
 
 ## 5. Requisitos não-funcionais
