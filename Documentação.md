@@ -106,7 +106,7 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 | Nome        | Gerenciar Leilões                                                                                              |
 | Versão      | 1.0                                                                                                            |
 | Descrição   | O leiloeiro deve ser capaz de gerenciar todas as funcionalidades de um leilão, ou seja: Deve ser capaz de criar um novo leilão, com seus itens e datas de acontecimento; Deve ser capaz de iniciar um leilão; Deve ser capaz de escolher o próximo item a ser leiloado ; Deve ser capaz de arrematar o item para o comprador; Deve ser capaz de encerrar um leilão;                                                       |
-| Regra de negócio   | RN1                                                                                                     |
+| Regra de negócio   | RN1, RN2                                                                                                |
 
 
 ## 5. Requisitos não-funcionais
