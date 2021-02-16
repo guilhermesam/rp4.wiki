@@ -155,13 +155,20 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 |-------------|----------------------------------------------------------------------------------------------------------------|
 | Nome        | Credibilidade                                                                                                  |
 | Versão      | 1.0                                                                                                            |
-| Descrição   | Para participar de uma sessão de leilão o usuário deve estar com o nome limpo no órgão de serviço de proteção ao crédito do seu país.Caso um participante não honre com suas dívidas, deve-se encaminhar o seu nome ao serviço de proteção de crédito.              |            
+| Descrição   | Para participar de uma sessão de leilão o usuário deve estar com o nome limpo no órgão de serviço de proteção ao crédito do seu país.Caso um participante não honre com suas dívidas, deve-se encaminhar o seu nome ao serviço de proteção de crédito.                   |            
 
 |Identificador| RN 2                                                                                                           |
 |-------------|----------------------------------------------------------------------------------------------------------------|
 | Nome        | Conexão                                                                                                        |
 | Versão      | 1.0                                                                                                            |
-| Descrição   | Uma vez que o sistema de leilão opera em tempo real, o usuário deve possuir acesso a internet de banda larga de no mínimo 10mb/s para ter acesso ao leilão.                                                                                                              |            
+| Descrição   | Uma vez que o sistema de leilão opera em tempo real, o usuário deve possuir acesso a internet de banda larga de no mínimo 10mb/s para ter acesso ao leilão.                                                                                                              |
+
+|Identificador| RN 2                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Moeda                                                                                                          |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | Todas as transações monetárias feitas no sistema devem ser realizadas utilizando uma moeda internacional.      |                                                                                                                   
+            
 
 
 
