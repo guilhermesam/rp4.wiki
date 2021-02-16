@@ -73,12 +73,12 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 ## 4. Funcionalidades do sistema
 
 ### 4.1 Requisitos funcionais
-|Identificador| Descrição                                                                                                      |
+|Identificador| RF 1                                                                                                           |
 |-------------|----------------------------------------------------------------------------------------------------------------|
-| Nome        |  O leiloeiro pode criar e gerenciar novas sessões de leilões virtuais.                                         |
-| Versão      |  O funcionário tem acesso à funcionalidades relacionadas a recursos humanos e contabilidade.                   |
-| Descrição   | O cliente pode participar de leilões, seja apenas como espectador ou efetivamente buscando adquirir o produto. |
-| Regra de negócio   | O cliente pode participar de leilões, seja apenas como espectador ou efetivamente buscando adquirir o produto. |
+| Nome        |  Manter usuário,                                                                                               |
+| Versão      |  1.0                                                                                                           |
+| Descrição   | O sistema deve realizar todas as ações de gerenciamento de usuários.                                           |
+| Regra de negócio   | -                                                                                                       |
 
 
 ## 5. Requisitos não-funcionais
