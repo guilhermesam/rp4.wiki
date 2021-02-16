@@ -80,11 +80,20 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 | Descrição   | O sistema deve realizar todas as ações de gerenciamento de usuários.                                           |
 | Regra de negócio   | -                                                                                                       |
 
-|Identificador| RF 1                                                                                                           |
+|Identificador| RF 2                                                                                                           |
 |-------------|----------------------------------------------------------------------------------------------------------------|
 | Nome        | Efetuar login                                                                                                  |
 | Versão      | 1.0                                                                                                            |
 | Descrição   | O usuário deve conseguir acessar sua conta no sistema através de seus dados cadastrais.                        |
+| Regra de negócio   | RN1                                                                                                     |
+
+|Identificador| RF 2                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Participar de leilão                                                                                           |
+| Versão      | 1.0                                                                                                            |
+| Descrição   |O usuário deve ser capaz de buscar por todos os leilões em andamento;
+O usuário devidamente cadastrado e sem irregularidades com seu nome deve ser capaz de entrar em qualquer sessão em andamento;
+                                                                                                                               |
 | Regra de negócio   | RN1                                                                                                     |
 
 
