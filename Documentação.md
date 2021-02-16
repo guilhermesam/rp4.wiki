@@ -92,7 +92,21 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 | Nome        | Participar de leilão                                                                                           |
 | Versão      | 1.0                                                                                                            |
 | Descrição   | O usuário deve ser capaz de buscar por todos os leilões em andamento; O usuário devidamente cadastrado e sem irregularidades com seu nome deve ser capaz de entrar em qualquer sessão em andamento;|
-| Regra de negócio   | RN1, RN2                                                                                                     |
+| Regra de negócio   | RN1, RN2                                                                                                |
+
+|Identificador| RF 4                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Realizar lance                                                                                                 |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | O usuário deve ser capaz de realizar lances em quaisquer leilão que esteja em andamento. Devem ser contabilizados todos os lances que possuírem um valor maior do que o maior lance vigente                                                                          |
+| Regra de negócio   | RN1, RN2 e RN3                                                                                          |
+
+|Identificador| RF 5                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Gerenciar Leilões                                                                                              |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | O leiloeiro deve ser capaz de gerenciar todas as funcionalidades de um leilão, ou seja: Deve ser capaz de criar um novo leilão, com seus itens e datas de acontecimento; Deve ser capaz de iniciar um leilão; Deve ser capaz de escolher o próximo item a ser leiloado ; Deve ser capaz de arrematar o item para o comprador; Deve ser capaz de encerrar um leilão;                                                       |
+| Regra de negócio   | RN1                                                                                                     |
 
 
 ## 5. Requisitos não-funcionais
