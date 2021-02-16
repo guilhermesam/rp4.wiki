@@ -70,16 +70,37 @@ O sistema também deve conter um subsistema de gerenciamento, que será respons�
 ### 3.2 Interfaces de Comunicação
 Por se tratar de um sistema web, utilizando de frequentes trocas de informações pessoais sensíveis, tais como senhas, cartões de crédito, etc., o protocolo de comunicação utilizado no sistema será o HTTPS (Hypertext Transfer Protocol Secure), visando aumentar a segurança nas trocas de informação entre o usuário e os servidores evitando, assim, que pessoas mal-intencionadas interceptam a troca de dados.
 
-## 4. Apêndice A: Modelos de Análise
+## 4. Funcionalidades do sistema
 
-### 4.1 Diagrama de Pacotes
+### 4.1 Requisitos funcionais
+|Identificador| Descrição                                                                                                      |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        |  O leiloeiro pode criar e gerenciar novas sessões de leilões virtuais.                                         |
+| Versão      |  O funcionário tem acesso à funcionalidades relacionadas a recursos humanos e contabilidade.                   |
+| Descrição   | O cliente pode participar de leilões, seja apenas como espectador ou efetivamente buscando adquirir o produto. |
+| Regra de negócio   | O cliente pode participar de leilões, seja apenas como espectador ou efetivamente buscando adquirir o produto. |
+
+
+## 5. Requisitos não-funcionais
+
+### 5.1 Requisitos de performance
+
+### 5.2 Requisitos de confiabilidade
+
+### 5.3 Requisitos de segurança
+
+### 5.4 Regras de negócio
+
+## 6. Apêndice A: Modelos de Análise
+
+### 6.1 Diagrama de Pacotes
 ![Diagrama de Pacotes](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/PackageDiagram.png)
 
-### 4.2 Diagrama de Implantação
+### 6.2 Diagrama de Implantação
 ![Diagrama de Implantação](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/DeploymentDiagram.png)
 
-### 4.3 Diagrama de Classes
+### 6.3 Diagrama de Classes
 ![Diagrama de Classes](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/ClassDiagram.png)
 
-### 4.4 Diagrama Entidade-Relacionamento
+### 6.4 Diagrama Entidade-Relacionamento
 ![Diagrama de Entidade-Relacionamento](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/ERDiagram-Version2.png)
