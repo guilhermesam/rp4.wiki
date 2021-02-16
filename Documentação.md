@@ -112,12 +112,59 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 ## 5. Requisitos não-funcionais
 
 ### 5.1 Requisitos de performance
+|Identificador| RFN 1                                                                                                          |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Performance de conexões de internet                                                                            |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | Considerando o fato de que o sistema deve operar em tempo real, apenas usuários com conexões rápidas e estáveis à internet devem ser aceitos.                                                                                                                       |
+| Regra de negócio   | RN2                                                                                                     |
+
+|Identificador| RFN 2                                                                                                          |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Escalabilidade                                                                                                 |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | Visando a escalabilidade do sistema, os recursos de hardware podem ser aumentados de acordo com a demanda.     |
+| Regra de negócio   | -                                                                                                       |
 
 ### 5.2 Requisitos de confiabilidade
 
+|Identificador| RFN 3                                                                                                          |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Disponibilidade do Sistema                                                                                     |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | O sistema não pode ser interrompido durante a execução de uma sessão de leilão.                                |
+| Regra de negócio   | -                                                                                                       |
+
+|Identificador| RFN 4                                                                                                          |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Tempo de resposta                                                                                              |
+| Versão      | 1.0                                                                                                            |
+| Descrição   |O sistema deve garantir que, dada qualquer requisição feita pelo usuário, o tempo de resposta não ultrapasse 8 segundos.|            
+| Regra de negócio   | RN 2                                                                                                    |
+
 ### 5.3 Requisitos de segurança
+|Identificador| RFN 5                                                                                                          |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Rastreamento de ataques de clonagem                                                                            |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | O sistema deve garantir que tentativas de clonagem do site, para quaisquer fins que tenham, sejam bloqueadas.  |            
+| Regra de negócio   |                                                                                                         |
 
 ### 5.4 Regras de negócio
+|Identificador| RN 1                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Credibilidade                                                                                                  |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | Para participar de uma sessão de leilão o usuário deve estar com o nome limpo no órgão de serviço de proteção ao crédito do seu país.
+Caso um participante não honre com suas dívidas, deve-se encaminhar o seu nome ao serviço de proteção de crédito.              |            
+
+|Identificador| RN 2                                                                                                           |
+|-------------|----------------------------------------------------------------------------------------------------------------|
+| Nome        | Conexão                                                                                                        |
+| Versão      | 1.0                                                                                                            |
+| Descrição   | Uma vez que o sistema de leilão opera em tempo real, o usuário deve possuir acesso a internet de banda larga de no mínimo 10mb/s para ter acesso ao leilão.                                                                                                              |            
+
+
 
 ## 6. Apêndice A: Modelos de Análise
 
