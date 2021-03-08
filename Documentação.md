@@ -184,4 +184,4 @@ Por se tratar de um sistema web, utilizando de frequentes trocas de informaçõe
 ![Diagrama de Classes](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/ClassDiagram.png)
 
 ### 6.4 Diagrama Entidade-Relacionamento
-![Diagrama de Entidade-Relacionamento](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/ERDiagram-Version2.png)
+![Diagrama de Entidade-Relacionamento](https://github.com/guilhermesam/rp4/blob/main/docs/diagrams/ERDiagram-Version3.png)
