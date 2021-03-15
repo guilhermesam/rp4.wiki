@@ -86,7 +86,7 @@ interface IReadonlyBaseRepository<T> {
 }
 
 // interface filha
-interface IAuctionsRepository extends IReadonlyBaseRepository<Entity> {
+interface IAuctionsRepository<T> extends IReadonlyBaseRepository<T> {
     close(id: string): Promise<void>,
     searchById(id: string): Promise<Auction>,
     setAuctionEndDate(id: string, endDate: string): Promise<void>
@@ -98,7 +98,7 @@ Como é possível notar, existe um argumento entre sinais de maior e menor após
 - **EntityRepository**: É a classe que implementa a interface do repositório. Nesta irão conter os métodos que manipulam o banco de dados propriamente dito. Reforçando o que foi dito anteriormente, a camada dos repositórios deve somente manipular a persistência dos dados em um banco de dados, portanto, a implementação dos métodos descritos pela respectiva interface não deve conter quaisquer regras de negócio ou fragmento de requisito. No projeto, é utilizado o ORM para manipulação do banco de dados e, por ser uma ferramenta de mapeamento da forma relacional em objeto, seus métodos normalmente não contém _queries_ SQL, porém, podem ser utilizadas em situações específicas. Uma implementação de repositório pode se parecer com o seguinte:
 
 ```typescript
-export default class EntityRepository implements IEntityRepository {
+export default class EntityRepository implements IEntityRepository<Entity> {
   async create (data: Entity): Promise<void> {
     await getRepository(Entity).save(data)
   }
